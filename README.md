@@ -100,7 +100,21 @@ Since 0.2.1, the project uses Jakarta XML Binding 4. Java callers that marshal t
 
 ## Build and verify
 
-Use Java 21. The Maven wrapper downloads the pinned Maven 3.10.2 distribution and checks its SHA-256:
+Use Java 21. The Maven wrapper downloads the pinned Maven 3.10.2 distribution and checks its SHA-256.
+
+Fast push verification (reactor version check, compiler and Maven plugin unit tests, Gradle plugin compilation and `validatePlugins`, capped Gradle workers):
+
+```sh
+make verify-push
+```
+
+Full verification (includes isolated Maven Invoker consumer builds and Gradle TestKit consumer builds; `make verify` is an alias):
+
+```sh
+make verify-full
+```
+
+Underlying tool commands:
 
 ```sh
 ./mvnw -B -ntp install

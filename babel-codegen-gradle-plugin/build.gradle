@@ -48,6 +48,7 @@ tasks.withType(Test).configureEach {
     useJUnitPlatform()
     systemProperty 'java.io.tmpdir', temporaryDir.absolutePath
     maxHeapSize = '768m'
+    maxParallelForks = Math.max(1, Runtime.runtime.availableProcessors().intdiv(2))
     systemProperty 'babelTestGradleHome', System.getProperty('babelTestGradleHome', gradle.gradleHomeDir.absolutePath)
     systemProperty 'babelTestJavaHome', System.getProperty('babelTestJavaHome', System.getProperty('java.home'))
     systemProperty 'babelTestJavaVersion', System.getProperty('java.specification.version')
