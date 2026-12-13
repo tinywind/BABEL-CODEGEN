@@ -58,7 +58,7 @@
             <dependency>
                 <groupId>org.codehaus.plexus</groupId>
                 <artifactId>plexus-utils</artifactId>
-                <version>4.2.0</version>
+                <version>4.3.0</version>
             </dependency>
             <dependency>
                 <groupId>com.google.guava</groupId>
@@ -93,7 +93,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
                 <configuration>
                     <argLine>-Djava.io.tmpdir="${project.build.directory}"</argLine>
                 </configuration>
